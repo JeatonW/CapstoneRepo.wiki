@@ -45,4 +45,5 @@
 
 **pseudolang.txt**
 **exampleEquations.txt**
-* pseudolang.txt contains examples of scripts that a user may have created on their own. exampleEquations.txt contains a couple of examples of various functions that a user may use in a script, and various equations that may be written.
+* pseudolang.txt contains examples of scripts that a user may have created on their own.
+* exampleEquations.txt contains a couple of examples of various functions that a user may use in a script, and various equations that may be written.
