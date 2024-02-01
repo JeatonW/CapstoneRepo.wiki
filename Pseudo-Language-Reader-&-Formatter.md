@@ -1,0 +1,40 @@
+**Reader.py**
+* The core of the pseudo language reader.
+* Contains a TreeNode data structure class to allow for a more convenient storage method for each line of code in the user-created script.
+* What it does:
+1. Reads a given file.
+2. Counts the number of tabs before each line, and remembers the line number of each "command". Converts each line of script into these commands using the CommandFormatter. 
+3. Fills the tree with these commands in order. 
+4. Evokes the solve function of each command in order. Currently prints the resulting command and values after each solved solution is determined.
+
+
+**CommandFormatter.py**
+
+* Contains a parent class "Formatted Command", and many children classes of each of the possible commands that can be used in a user-created script. 
+* Possible commands (children classes):
+1. Variable Declaration (assigns a script variable to a value)
+2. If statement (unfinished)
+3. While loop (unfinished)
+4. For loop (unfinished)
+5. Paste (pastes a string)
+6. Highlight (highlights x characters of text starting at the current cursor position)
+7. Start cursor (moves the cursor according to where the cursor originally was upon starting the script)
+8. Move Cursor (moves the cursor according to where it currently is)
+9. Script begin (head of the three in the Reader file)
+10. HotKey (determines what keys must be pressed for a script to execute)
+11. Language (determines what language the user must currently be coding in for code in the script to be executed)
+* All of these commands have a syntax checking method, as well as an equation solving method.
+
+
+**EquationSolver.py**
+* Takes a mathematical equation in the form of a string and converts it into a float value.
+
+
+**StringSolver.py**
+* Takes an equation that involves combining several strings together and returns a complete string.
+
+**LinkedList.py**
+* A two-way traversable linked list, used for solving equations.
+
+**VariableDictionary.py**
+* A class containing a static dictionary that remembers the values of variables in the script.
