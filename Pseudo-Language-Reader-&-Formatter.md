@@ -34,8 +34,15 @@
 **StringSolver.py**
 * Takes an equation that involves combining several strings together and returns a complete string.
 
+
 **LinkedList.py**
 * A two-way traversable linked list, used for solving equations.
 
+
 **VariableDictionary.py**
 * A class containing a static dictionary that remembers the values of variables in the script.
+
+
+**pseudolang.txt**
+**exampleEquations.txt**
+* pseudolang.txt contains examples of scripts that a user may have created on their own. exampleEquations.txt contains a couple of examples of various functions that a user may use in a script, and various equations that may be written.
