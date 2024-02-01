@@ -10,6 +10,7 @@
 
 **CommandFormatter.py**
 
+* Takes in a singular line of code at a time, evaluates its syntax, evokes the equation solver when necessary, and converts the line of code into something useable; a command type, and the solved values of equations used in script's variable declarations and function parameters.
 * Contains a parent class "Formatted Command", and many children classes of each of the possible commands that can be used in a user-created script. 
 * Possible commands (children classes):
 1. Variable Declaration (assigns a script variable to a value)
