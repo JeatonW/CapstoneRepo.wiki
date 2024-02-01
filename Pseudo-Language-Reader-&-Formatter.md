@@ -17,13 +17,13 @@
 2. If statement (unfinished)
 3. While loop (unfinished)
 4. For loop (unfinished)
-5. Paste (pastes a string)
-6. Highlight (highlights x characters of text starting at the current cursor position)
-7. Start cursor (moves the cursor according to where the cursor originally was upon starting the script)
-8. Move Cursor (moves the cursor according to where it currently is)
+5. Paste function (pastes a string)
+6. Highlight function (highlights x characters of text starting at the current cursor position)
+7. Start cursor function (moves the cursor according to where the cursor originally was upon starting the script)
+8. Move Cursor function (moves the cursor according to where it currently is)
 9. Script begin (head of the three in the Reader file)
-10. HotKey (determines what keys must be pressed for a script to execute)
-11. Language (determines what language the user must currently be coding in for code in the script to be executed)
+10. HotKey declaration (determines what keys must be pressed for a script to execute)
+11. Language statement (determines if the following code should be executed based on what language the user is coding in)
 * All of these commands have a syntax checking method, as well as an equation solving method.
 
 
