@@ -22,8 +22,8 @@
 7. Start cursor function (moves the cursor according to where the cursor originally was upon starting the script)
 8. Move Cursor function (moves the cursor according to where it currently is)
 9. Script begin (head of the three in the Reader file)
-10. HotKey declaration (determines what keys must be pressed for a script to execute)
-11. Language statement (determines if the following code should be executed based on what language the user is coding in)
+10. HotKey declaration (determines what keys must be pressed for a script to execute) (unfinished)
+11. Language statement (determines if the following code should be executed based on what language the user is coding in) (unfinished)
 * All of these commands have a syntax checking method, as well as an equation solving method.
 
 
