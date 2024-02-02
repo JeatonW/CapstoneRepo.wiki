@@ -24,6 +24,7 @@
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#general_settings" target="_top">general_settings()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#preferences_settings" target="_top">preferences_settings()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#undo_action" target ="_top">undo_action()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#uredo_action" target ="_top">redo_action()</a>
 
 ## load_users()
 * function to load from our user.json file
@@ -141,4 +142,7 @@
 
 
 ## undo_action()
+* a function that allows users to revert the last action they performed within the application. 
 
+## redo_action()
+* function complements undo_action() by enabling users to reapply actions they've previously undone.
