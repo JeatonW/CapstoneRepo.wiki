@@ -144,5 +144,11 @@
 ## undo_action()
 * a function that allows users to revert the last action they performed within the application. 
 
+
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/402a8699-88ea-414d-92f1-7d98f9c51439)
+
 ## redo_action()
 * function complements undo_action() by enabling users to reapply actions they've previously undone.
+
+
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/bde443a1-38cb-46ed-9dc2-14d01a710bf3)
