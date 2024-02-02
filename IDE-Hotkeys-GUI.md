@@ -23,7 +23,7 @@
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#create_settings" target="_top">create_settings()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#general_settings" target="_top">general_settings()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#preferences_settings" target="_top">preferences_settings()</a>
-
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#undo_action" target ="_top">undo_action()</a>
 
 ## load_users()
 * function to load from our user.json file
@@ -139,4 +139,6 @@
 
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/e7838f7a-3948-4319-9238-9599248b10ca)
 
+
+##undo_action
 
