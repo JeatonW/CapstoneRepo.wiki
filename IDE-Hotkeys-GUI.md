@@ -33,6 +33,7 @@
 
 ## load_settings()
 * function to load config.json
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/ee9c62a8-ab12-45f4-8d95-11ea555f6105)
 
 
