@@ -4,7 +4,7 @@
 * save_config()
 * login()
 * signup()
-* IDEHotkeysApp()
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#class-idehotkeysapp">IDEHotkeysApp()</a>
 
 ## class IDEHotkeysApp()
 * create_login_signup_frame()
