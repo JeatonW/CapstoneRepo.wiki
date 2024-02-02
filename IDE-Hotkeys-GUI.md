@@ -7,7 +7,7 @@
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#class-idehotkeysapp" target="_top">IDEHotkeysApp()</a>
 
 ## class IDEHotkeysApp()
-* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#__init__" target="_top">__init__()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#init" target="_top">__init__()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#create_login_signup_frame" target="_top">create_login_signup_frame()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#perform_login" target="_top">perform_login()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#perform_signup" target="_top">perform_signup()</a>
