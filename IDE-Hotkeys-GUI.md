@@ -7,22 +7,22 @@
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#class-idehotkeysapp" target="_top">IDEHotkeysApp()</a>
 
 ## class IDEHotkeysApp()
-* __init__()
-* create_login_signup_frame()
-* perform_login()
-* perform_signup()
-* create_main_frame()
-* load_script()
-* create_new_newscript()
-* manage_ides()
-* go_to_settings()
-* create_menu()
-* show_hotkey_help
-* save()
-* configure_json()
-* create_settings()
-* general_settings()
-* preferences_settings()
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#__init__" target="_top">__init__()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#create_login_signup_frame" target="_top">create_login_signup_frame()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#perform_login" target="_top">perform_login()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#perform_signup" target="_top">perform_signup()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#create_main_frame" target="_top">create_main_frame()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_script" target="_top">load_script()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#create_new_newscript" target="_top">create_new_newscript()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#manage_ides" target="_top">manage_ides()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#go_to_settings" target="_top">go_to_settings()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#create_menu" target="_top">create_menu()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#show_hotkey_help" target="_top">show_hotkey_help()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#save" target="_top">save()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#configure_json" target="_top">configure_json()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#create_settings" target="_top">create_settings()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#general_settings" target="_top">general_settings()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#preferences_settings" target="_top">preferences_settings()</a>
 
 
 ## load_users()
