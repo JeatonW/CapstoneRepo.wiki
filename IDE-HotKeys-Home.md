@@ -2,4 +2,4 @@
 <br>
 [Keyboard Listener/Controller](https://github.com/JeatonW/CapstoneRepo/wiki/Keyboard-Listener-and-Keyboard-Controller)
 <br>
-[GUI]https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI
+[GUI](https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI)
