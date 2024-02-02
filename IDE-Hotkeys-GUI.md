@@ -1,4 +1,4 @@
-## test3.py
+* ## test3.py
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_users" target="_top">load_users()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_settings" target="_top">load_settings()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#save_config" target="_top">save_config()</a>
