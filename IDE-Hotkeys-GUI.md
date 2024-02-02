@@ -26,7 +26,8 @@
 
 
 ## load_users()
-<div>* function to load from our user.json file</div>
+<div>
+* function to load from our user.json file </div>
 
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/d236a7e8-6968-4fd3-b651-3c48e0d96fcd)
 
