@@ -1,4 +1,4 @@
-<h1>class IDEHotkeysApp()<h1>
+## class IDEHotkeysApp()
 *create_login_signup_frame()
 *perform_login()
 *perform_signup()
