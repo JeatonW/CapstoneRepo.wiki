@@ -7,6 +7,7 @@
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#class-idehotkeysapp" target="_top">IDEHotkeysApp()</a>
 
 ## class IDEHotkeysApp()
+* __init__()
 * create_login_signup_frame()
 * perform_login()
 * perform_signup()
@@ -39,5 +40,40 @@
 ## signup()
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/3f39c6ad-03c2-4113-84b6-669a14b1beff)
 
+## __init__()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/f5a9fc7a-7e30-40a3-b58a-98bb5a82e196)
+
+## create_login_signup_frame()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/6f397f24-3fd4-474b-835d-59df51cb6b76)
+
+## perform_login()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/5bd1bc8c-6c0c-44eb-96c2-e44d3b170305)
+
+## perform_signup()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/af2f4557-1c88-4af6-9a10-b2f09688515d)
+
+## create_main_frame()
+
+## load_script()
+
+## create_new_newscript()
+
+## manage_ides()
+
+## go_to_settings()
+
+## create_menu()
+
+## show_hotkey_help
+
+## save()
+
+## configure_json()
+
+## create_settings()
+
+## general_settings()
+
+## preferences_settings()
 
 
