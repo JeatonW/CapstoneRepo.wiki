@@ -24,8 +24,7 @@
 * preferences_settings()
 
 
-##load_users()
-
+## load_users()
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/d236a7e8-6968-4fd3-b651-3c48e0d96fcd)
 
 
