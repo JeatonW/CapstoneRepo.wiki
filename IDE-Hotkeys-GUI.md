@@ -27,8 +27,9 @@
 
 ## load_users()
 * function to load from our user.json file
-|![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/d236a7e8-6968-4fd3-b651-3c48e0d96fcd){align=left}|
-
+<div>
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/d236a7e8-6968-4fd3-b651-3c48e0d96fcd)
+</div>
 
 ## load_settings()
 * function to load config.json
