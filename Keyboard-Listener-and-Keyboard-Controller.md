@@ -13,6 +13,7 @@
 * Program designed to control the movement of the insertion point within an IDE.
 * In order to speed up a potential if-else statement, for example, this program will go through each of the variable names within the loop .
 * Allows the user to not have to move their mouse every time they would like to go to the next variable name (ONLY SIMULATED CURRENTLY 2/1/2024)
+* Uses the pyautogui, pyperclip, and time libraries
 
 ### Currently has simulated implementations with:
 * for i in range( , ):
