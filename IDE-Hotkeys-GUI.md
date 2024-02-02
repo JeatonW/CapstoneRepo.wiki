@@ -4,7 +4,7 @@
 * save_config()
 * login()
 * signup()
-
+* IDEHotkeysApp()
 
 ## class IDEHotkeysApp()
 * create_login_signup_frame()
