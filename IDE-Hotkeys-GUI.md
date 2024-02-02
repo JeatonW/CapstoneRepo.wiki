@@ -1,5 +1,5 @@
 ## test3.py
-* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_users">load_users()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_users" target="_top">load_users()</a>
 * load_settings()
 * save_config()
 * login()
