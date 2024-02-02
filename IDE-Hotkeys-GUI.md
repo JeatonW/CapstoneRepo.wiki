@@ -1,4 +1,4 @@
-* ## test3.py
+## test3.py
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_users" target="_top">load_users()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_settings" target="_top">load_settings()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#save_config" target="_top">save_config()</a>
@@ -26,13 +26,13 @@
 
 
 ## load_users()
-<div>
-* function to load from our user.json file </div>
+* function to load from our user.json file
+<img align="left" src=https://github.com/JeatonW/CapstoneRepo/assets/71780851/d236a7e8-6968-4fd3-b651-3c48e0d96fcd>
 
-![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/d236a7e8-6968-4fd3-b651-3c48e0d96fcd)
 
 ## load_settings()
 * function to load config.json
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/ee9c62a8-ab12-45f4-8d95-11ea555f6105)
 
 ## save_config()
