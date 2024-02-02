@@ -50,30 +50,43 @@
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/5bd1bc8c-6c0c-44eb-96c2-e44d3b170305)
 
 ## perform_signup()
-![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/af2f4557-1c88-4af6-9a10-b2f09688515d)
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/a4d656a8-40e4-4f52-9ac2-7b5b53a19d09)
 
 ## create_main_frame()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/45d6efb9-331c-488a-9d92-46b99a108897)
 
 ## load_script()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/33d80780-0548-4566-9760-2f817b537086)
 
 ## create_new_newscript()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/43f5a6ea-35ee-4d0f-8042-053dcf3b6fcb)
 
 ## manage_ides()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/3d5b0fd7-95a9-4a1f-a5f7-61c2c8862d8f)
 
 ## go_to_settings()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/80012906-b587-4f17-85c2-e74b7c67c239)
 
 ## create_menu()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/c57a6509-e86b-4841-a419-8050f64d8a1b)
 
 ## show_hotkey_help
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/46a9fcb6-f81a-4553-9b6a-a4fe23a27ece)
 
 ## save()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/baec85f9-45f0-481f-9e44-56e804d0ffb0)
 
 ## configure_json()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/39af961e-0f2a-4b8f-a56a-46913b5bd92a)
 
 ## create_settings()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/d0ea86ae-471e-4840-ae13-782b8115862e)
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/e5767537-934f-4cc7-945e-5a3b94b66603)
 
 ## general_settings()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/21cd911e-bfad-4404-807b-662b857dbfb6)
 
 ## preferences_settings()
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/e7838f7a-3948-4319-9238-9599248b10ca)
 
 
