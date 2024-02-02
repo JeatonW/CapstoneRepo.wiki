@@ -1,9 +1,9 @@
 ## test3.py
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_users" target="_top">load_users()</a>
-* load_settings()
-* save_config()
-* login()
-* signup()
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#load_settings" target="_top">load_settings()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#save_config" target="_top">save_config()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#login" target="_top">login()</a>
+* <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#signup" target="_top">signup()</a>
 * <a href = "https://github.com/JeatonW/CapstoneRepo/wiki/IDE-Hotkeys-GUI#class-idehotkeysapp" target="_top">IDEHotkeysApp()</a>
 
 ## class IDEHotkeysApp()
