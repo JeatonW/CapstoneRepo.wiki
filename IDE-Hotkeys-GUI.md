@@ -39,12 +39,13 @@
 
 ## save_config()
 * dumps information into config.json
-<img align="left" src=>
+
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/b1d5b768-ccf9-4282-b013-2bf152f0251c)
 
 ## login()
 * function that pops up a message box and returns a bool
-<img align="left" src=>
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/92248dd6-fe5b-4629-9f92-009c275d65ed)
 
 ## signup()
