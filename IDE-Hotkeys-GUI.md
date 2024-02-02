@@ -32,89 +32,109 @@
 
 ## load_settings()
 * function to load config.json
-<img align="left" src=>
-![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/ee9c62a8-ab12-45f4-8d95-11ea555f6105)
+<img align="left" src=https://github.com/JeatonW/CapstoneRepo/assets/71780851/ee9c62a8-ab12-45f4-8d95-11ea555f6105>
+
 
 ## save_config()
 * dumps information into config.json
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/b1d5b768-ccf9-4282-b013-2bf152f0251c)
 
 ## login()
 * function that pops up a message box and returns a bool
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/92248dd6-fe5b-4629-9f92-009c275d65ed)
 
 ## signup()
 * will check if the information is in user.json
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/3f39c6ad-03c2-4113-84b6-669a14b1beff)
 
 ## __init__()
 * where our class begins
 * sets the title,geometry, and loads our settings and user
 * creates the starting frame
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/f5a9fc7a-7e30-40a3-b58a-98bb5a82e196)
 
 ## create_login_signup_frame()
 * where the program starts in
 * creates the buttons and boxes for this frame
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/6f397f24-3fd4-474b-835d-59df51cb6b76)
 
 ## perform_login()
 * controls the login button on the main menu
 * calls the login() function and checks if the username and password are in the json
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/5bd1bc8c-6c0c-44eb-96c2-e44d3b170305)
 
 ## perform_signup()
 * adds information from the username and password box to the json file
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/a4d656a8-40e4-4f52-9ac2-7b5b53a19d09)
 
 ## create_main_frame()
 * loads after logging in
 * here 3 buttons are created
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/45d6efb9-331c-488a-9d92-46b99a108897)
 
 ## load_script()
 * currently unused
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/33d80780-0548-4566-9760-2f817b537086)
 
 ## create_new_newscript()
 * unused
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/43f5a6ea-35ee-4d0f-8042-053dcf3b6fcb)
 
 ## manage_ides()
 * unused
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/3d5b0fd7-95a9-4a1f-a5f7-61c2c8862d8f)
 
 ## go_to_settings()
 *takes you to the create_settings function
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/80012906-b587-4f17-85c2-e74b7c67c239)
 
 ## create_menu()
 * controls the top menu bar when logging in
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/c57a6509-e86b-4841-a419-8050f64d8a1b)
 
 ## show_hotkey_help
 *displays a message when clicking help on the top bar
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/46a9fcb6-f81a-4553-9b6a-a4fe23a27ece)
 
 ## save()
 *saves all information in the settings and writes it to the config
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/baec85f9-45f0-481f-9e44-56e804d0ffb0)
 
 ## configure_json()
 *calls save_config and writes information to it
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/39af961e-0f2a-4b8f-a56a-46913b5bd92a)
 
 ## create_settings()
 *makes the whole settings window including the left bar
+<img align="left" src=>
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/d0ea86ae-471e-4840-ae13-782b8115862e)
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/e5767537-934f-4cc7-945e-5a3b94b66603)
 
 ## general_settings()
 * function that is called when the general button in the settings is clicked
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/21cd911e-bfad-4404-807b-662b857dbfb6)
 
 ## preferences_settings()
 * function that is called when the preferences button in the settings is clicked
+<img align="left" src=>
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/e7838f7a-3948-4319-9238-9599248b10ca)
 
 
