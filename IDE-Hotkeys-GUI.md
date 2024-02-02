@@ -1,5 +1,9 @@
 ## test3.py
-
+* load_users()
+* load_settings()
+* save_config()
+* login()
+* signup()
 
 
 ## class IDEHotkeysApp()
