@@ -14,8 +14,8 @@
 * Contains a parent class "Formatted Command", and many children classes for each of the possible commands that can be used in a user-created script. 
 * Possible commands (children classes):
 1. Variable Declaration (assigns a script variable to a value)
-2. If statement (unfinished)
-3. While loop (unfinished)
+2. If statement
+3. While loop
 4. For loop (unfinished)
 5. Paste function (pastes a string)
 6. Highlight function (highlights x characters of text starting at the current cursor position)
