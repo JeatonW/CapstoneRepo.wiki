@@ -35,6 +35,10 @@
 * Takes an equation that involves combining several strings together and returns a complete string.
 
 
+**ComparisonSolver.py**
+* Takes in a comparison equation as a string and returns 1 (True) or 0 (False).
+
+
 **LinkedList.py**
 * A two-way traversable linked list, used for solving equations.
 
