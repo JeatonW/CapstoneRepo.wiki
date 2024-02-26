@@ -2,6 +2,10 @@
 * Program designed to listen to the keystrokes a user makes
 * Necessary for the ability to track keyboard combinations identifiable with a shortcut.
 * Built using the pynput library and the time library.
+* Core of the Keylogger:
+
+![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/9ed78825-f397-473f-9ea8-b7537e5908a1)
+
 
 ###  **What it does**
 1. Firstly, the user must have their "script" created in future implementations, but for now any user keystrokes will be written in a user created "commands.txt" file.
