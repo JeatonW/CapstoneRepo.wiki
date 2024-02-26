@@ -17,23 +17,30 @@
 
 ### Currently has simulated implementations with:
 * for i in range( , ):
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/dd7a48dd-3052-4c1b-8b53-219e18344443)
 
 * for i in [PLACEHOLDER]:
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/b1e06afa-f82b-4658-8873-e8f86cb1a559)
 
 * while:
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/b99e87af-e705-4e94-8146-c2b4426540bf)
 
 * if [PLACEHOLDER]: 
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/c72f8008-02b6-4f44-87a2-237163c99fc5)
 
 * if-else statement
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/8e77fd92-ad57-40c1-91f4-86b102e8778f)
 
 * if-elif-else statement
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/504bd805-5b79-48b5-a886-39fe62bfaadc)
 
 * break statement contained within a while loop
+
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/089d4798-69cb-41a2-8b77-b0247bd307ef)
 
