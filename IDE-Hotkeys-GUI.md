@@ -158,6 +158,7 @@ this code above is what controls the whole layout of the main view. its basicall
 ```
 the code above is a simple stack panel with a huge text box filling the whole thing to display our description. this box gets put in the MainWindow by default and will change back upon selecting the Home button on the left
 
+# View 2: Edit Script
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71780851/0cab09ce-a944-4351-96ab-733a4a218932)
 ```
 <UserControl x:Class="ModernDesign.MVVM.View.CreateScriptView"
