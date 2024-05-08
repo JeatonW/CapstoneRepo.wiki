@@ -1,5 +1,5 @@
 # Installation
-Simply clone the repository to your local desktop.
+Simply clone the repository to your local desktop then run the ModernDesign.sln file.
 
 # How to Create your Hotkey(s)
 ## Navigate to the CreateScript Button: Locate and click on the CreateScript button. This will open a text box where you can start writing your script.
