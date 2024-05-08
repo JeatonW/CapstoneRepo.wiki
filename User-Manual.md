@@ -45,5 +45,5 @@ Simply clone the repository to your local desktop then run the ModernDesign.sln 
 
 
 ### If you have formatted the key properly, it should run as such. 
-https://cdn.discordapp.com/attachments/1194019915108208714/1237114736844210318/examplegif.gif?ex=663bc9e1&is=663a7861&hm=32eb521757ee6299199dd3682835b71d2fd2e432cbb82e74157c5eaf5ccf57c2&
+[[https://cdn.discordapp.com/attachments/1194019915108208714/1237114736844210318/examplegif.gif?ex=663bc9e1&is=663a7861&hm=32eb521757ee6299199dd3682835b71d2fd2e432cbb82e74157c5eaf5ccf57c2&]]
 ## Disclaimer: If your functions are not displaying properly, ensure that when you are finished with the program you either press the 'ESC' key to exit the script or click the logo in your desktray and stop the listener.
