@@ -2,7 +2,8 @@
 Simply clone the repository to your local desktop then run the ModernDesign.sln file.
 
 # How to Create your Hotkey(s)
-## Disclaimer: If your functions are not displaying properly, ensure that when you are finished with the program you either press the 'ESC' key to exit the script or click the logo in your desktray and stop the listener.
+
+## Please note that you should not include the TAB key nor the ESC key into any of your hotkeys.
 ## Navigate to the CreateScript Button: Locate and click on the CreateScript button. This will open a text box where you can start writing your script.
 
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/801ef1da-af3e-45d9-bd0b-ed7b792c05e8)
@@ -12,7 +13,7 @@ Simply clone the repository to your local desktop then run the ModernDesign.sln 
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/db536186-aa3b-47b9-b4f1-1ad8d1cea8e8)
 
 
-## You then need to assign which keys you want to combine into a hotkey. Please note that you should not include the TAB key nor the ESC key into any of your hotkeys. The formatting of the keys is very sensitive. Below we will create a hotkey using CTRL_L, ALT_L, and H, with “L” signifying the “left” version of ctrl and alt.
+## You then need to assign which keys you want to combine into a hotkey.  The formatting of the keys is very sensitive. Below we will create a hotkey using CTRL_L, ALT_L, and H, with “L” signifying the “left” version of ctrl and alt.
 
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/23cc0bb5-24ff-42d6-9f2a-9a99945d90a1)
 
@@ -41,3 +42,5 @@ Simply clone the repository to your local desktop then run the ModernDesign.sln 
 
 ### Once you have finished writing your hotkeys, press the save button to save it within your system.
 ### To load the file, press the Load Script Button and open your script file. This will check for formatting issues and ultimately run the hotkey system!
+
+## Disclaimer: If your functions are not displaying properly, ensure that when you are finished with the program you either press the 'ESC' key to exit the script or click the logo in your desktray and stop the listener.
