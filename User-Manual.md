@@ -3,7 +3,7 @@ Simply clone the repository to your local desktop then run the ModernDesign.sln 
 
 # How to Create your Hotkey(s)
 
-## Please note that you should not include the TAB key nor the ESC key into any of your hotkeys.
+## Please note that you should not include the TAB key nor the ESC key into any of your hotkeys. These are reserved keys.
 ## Navigate to the CreateScript Button: Locate and click on the CreateScript button. This will open a text box where you can start writing your script.
 
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/801ef1da-af3e-45d9-bd0b-ed7b792c05e8)
