@@ -2,6 +2,7 @@
 Simply clone the repository to your local desktop then run the ModernDesign.sln file.
 
 # How to Create your Hotkey(s)
+## Disclaimer: If your functions are not displaying properly, ensure that when you are finished with the program you either press the 'ESC' key to exit the script or click the logo in your desktray and stop the listener.
 ## Navigate to the CreateScript Button: Locate and click on the CreateScript button. This will open a text box where you can start writing your script.
 
 ![image](https://github.com/JeatonW/CapstoneRepo/assets/71781533/801ef1da-af3e-45d9-bd0b-ed7b792c05e8)
